@@ -1,0 +1,26 @@
+.headerClient {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.4rem;
+}
+
+.headerAdmin {
+    padding: 35px 42px 35px 104px;
+}
+
+.pageHeader {
+    color: #FFFFFF;
+}
+
+.pageHeaderButton {
+    min-width: 71px;
+    padding: 1.2rem;
+    font-size: 1.4rem;
+}
+
+@media screen and (min-width: 990px) {
+    .pageHeader {
+        width: 990px;
+        margin: 0 auto;
+    }
+}

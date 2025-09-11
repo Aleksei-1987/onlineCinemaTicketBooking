@@ -1,0 +1,9 @@
+.input {
+    display: block;
+    width: 100px;
+    margin-top: 1px;
+    padding: 8px;
+    font-size: 1.6rem;
+    color: #000000;
+    border: 1px solid #b7b7b7;
+}

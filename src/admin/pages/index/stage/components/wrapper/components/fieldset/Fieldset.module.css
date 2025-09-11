@@ -1,0 +1,39 @@
+.buttons {
+    margin-top: 10px;
+    padding: 0;
+    border: none;
+}
+
+.textCenter {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.button {
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.24), 0px 0px 3px rgba(0, 0, 0, 0.12);
+    border-radius: 3px;
+    border: none;
+    background-color: #FFFFFF;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 1.4rem;
+    transition-property: background-color;
+    transition-duration: .5s;
+    transition-timing-function: ease;
+}
+
+.buttonRegular {
+    color: #63536C;
+    padding: 12px 32px;
+    margin-top: 17px;
+}
+
+.buttonAccent {
+    color: #FFFFFF;
+    background-color: #16A6AF;
+    padding: 12px 32px;
+    margin-top: 17px;
+
+}

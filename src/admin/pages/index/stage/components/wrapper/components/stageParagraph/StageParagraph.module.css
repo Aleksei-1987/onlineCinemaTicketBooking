@@ -1,0 +1,10 @@
+.stageParagraph {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.stageParagraph:not(:first-of-type) {
+  margin-top: 35px;
+}

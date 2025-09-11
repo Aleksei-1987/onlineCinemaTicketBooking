@@ -1,0 +1,30 @@
+.chair {
+  display: inline-block;
+  vertical-align: middle;
+  width: 26px;
+  height: 26px;
+  border-width: 2px;
+  border-style: solid;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+
+.chair:not(:first-of-type) {
+  margin-left: 20px;
+}
+
+.chairStandart {
+  border-color: #393939;
+  background-color: #C4C4C4;
+}
+
+.chairVip {
+  border-color: #0a828a;
+  background-color: #b0d6d8;
+  background-image: url("./../../../../../../../../../../public/green-pattern.png");
+  background-repeat: repeat;
+}
+
+.chairDisabled {
+  border-color: #C4C4C4;
+}

@@ -1,14 +1,14 @@
-import { useState } from 'react'
-import './App.css'
+import "./App.css";
+import Client from "./client/Client";
+import Admin from "./admin/Admin";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      
+      <Client />
+      <Admin />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

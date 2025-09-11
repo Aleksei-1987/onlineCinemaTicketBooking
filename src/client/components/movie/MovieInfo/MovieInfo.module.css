@@ -1,0 +1,55 @@
+.movieInfo {
+    display: flex;
+}
+
+.moviePoster {
+    position: relative;
+    width: 12.5rem;
+    height: 17.5rem;
+
+}
+
+
+.moviePosterImage {
+    position: relative;
+    width: 12.5rem;
+    height: 17.5rem;
+}
+
+.moviePoster::after {
+    content: '';
+    display: block;
+    position: absolute;
+    right: -0.7rem;
+    top: -3rem;
+    border: 1.5rem solid transparent;
+    border-bottom: 0 solid transparent;
+    border-right: 0 solid transparent;
+    border-left: 0.7rem solid #772720;
+}
+
+.movieDescription {
+    flex-grow: 1;
+    padding-left: 1.5rem;
+}
+
+.movieTitle {
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+.movieSynopsis {
+    font-size: 1.4rem;
+    margin-top: 1rem;
+}
+
+.movieData {
+    font-size: 1.4rem;
+    font-weight: 300;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.movieDataDuration {
+    margin-right: 5px;
+}

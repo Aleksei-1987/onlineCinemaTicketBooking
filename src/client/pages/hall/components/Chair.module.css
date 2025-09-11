@@ -1,0 +1,36 @@
+.chair {
+    display: inline-block;
+    vertical-align: middle;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid #525252;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.chair:not(:first-of-type) {
+    margin-left: 4px;
+}
+
+
+.disabled {
+    opacity: 0;
+}
+
+.free {
+    background-color: #FFFFFF;
+}
+
+.taken {
+    background-color: transparent;
+}
+
+.vip {
+    background-color: #F9953A;
+}
+
+.selected {
+    background-color: #25C4CE;
+    box-shadow: 0px 0px 4px #16A6AF;
+    transform: scale(1.2);
+}

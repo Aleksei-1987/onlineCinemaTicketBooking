@@ -1,0 +1,10 @@
+.pageHeaderTitle {
+    margin: 0;
+    font-weight: 900;
+    font-size: 3.4rem;
+    text-transform: uppercase;
+}
+
+.pageHeaderTitle span {
+    font-weight: 100;
+}

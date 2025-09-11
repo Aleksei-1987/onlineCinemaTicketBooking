@@ -1,0 +1,16 @@
+.stage {
+    position: relative;
+    background-color: rgba(234, 233, 235, 0.95);
+}
+
+.stage::before {
+  content: '';
+  position: absolute;
+  left: 62px;
+  margin-left: -1px;
+  top: 0;
+  bottom: 0;
+  display: block;
+  width: 2px;
+  background-color: #BC95D6;
+}

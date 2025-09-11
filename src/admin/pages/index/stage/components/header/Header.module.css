@@ -1,0 +1,94 @@
+.header {
+    padding: 35px 42px 35px 104px;
+    position: relative;
+    box-sizing: border-box;
+    background-color: #63536C;
+    color: #FFFFFF;
+    transition-property: all;
+    transition-duration: .6s;
+    transition-timing-function: ease;
+    cursor: pointer;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  left: 62px;
+  margin-left: -1px;
+  top: 0;
+  bottom: 0;
+  display: block;
+  width: 2px;
+  background-color: #BC95D6;
+}
+
+.header::after {
+  content: '';
+  position: absolute;
+  top: calc(50% - 8px);
+  display: block;
+  right: 42px;
+  width: 24px;
+  height: 16px;
+  background-image: url("./../../../../../../public/switch.png");
+  background-size: 24px 16px;
+}
+
+.header:hover,
+.header:focus {
+  background-color: #89639e;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  counter-increment: num;
+  transition-property: all;
+  transition-duration: .6s;
+  transition-timing-function: ease;
+}
+
+.title::before {
+  content: counter(num);
+  position: absolute;
+  display: block;
+  left: 62px;
+  top: 50%;
+  margin-left: -22px;
+  margin-top: -22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 5px solid #BC95D6;
+  background-color: #FFFFFF;
+  box-sizing: border-box;
+  color: #63536C;
+  font-weight: 900;
+  font-size: 2.8rem;
+  text-align: center;
+  letter-spacing: normal;
+}
+
+.header:hover .title {
+  letter-spacing: 2px;
+  transition-property: all;
+  transition-duration: .6s;
+  transition-timing-function: ease;
+}
+
+.header:hover .title::before {
+  letter-spacing: normal;
+}
+
+.headerOpened+.wrapper {
+  display: block;
+}
+
+.headerClosed+.wrapper {
+  display: none;
+}
+
+.headerClosed::after {
+  transform: rotate(-90deg);
+}
